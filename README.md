@@ -1,5 +1,7 @@
 # NewsFeed
 
+![A blue bookmark sits in an illustrated newspaper spread](docs/readme-header.jpg)
+
 NewsFeed is an Android app for browsing, searching, reading, and saving news articles. It retrieves headlines from [NewsData.io](https://newsdata.io/), opens articles in an in-app WebView, and stores saved articles locally with Room.
 
 The project uses a single-activity architecture with MVVM, use cases, repository abstractions, Hilt dependency injection, and separate remote and local data sources.
